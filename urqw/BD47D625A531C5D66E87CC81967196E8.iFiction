@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ifindex version="1.0" xmlns="http://babel.ifarchive.org/protocol/iFiction/">
+	<story>
+		<identification>
+			<ifid>BD47D625A531C5D66E87CC81967196E8</ifid>
+			<format>urqw</format>
+		</identification>
+		<bibliographic>
+			<title>Человек из никогда</title>
+			<author>Евгений Бычков</author>
+			<language>ru</language>
+			<headline>Слабое инфантильное чтиво</headline>
+			<firstpublished>2011-02-10</firstpublished>
+			<genre>Фантастика</genre>
+			<group>URQ</group>
+			<description>Диплодок лениво поднял голову и медленно жевнул. Двое людей, даже если один из них стоял на коленях, совершенно не входили в круг его интересов.<br/>— Вы подружитесь, — сказал я и опустил руку в карман. — Ариведерчи.<br/>Заряженный конденсатор кольнул пальцы разрядом тока.<br/>— Стой! Подожди, у меня есть деньги… много денег… — лицо мафиози перекосилось и растаяло в воздухе. Как и весь этот доисторический мир.</description>
+		</bibliographic>
+		<contacts>
+			<url>https://urqw.github.io/UrqW/?id=man_from_nowhere</url>
+		</contacts>
+		<colophon>
+			<generator>UrqW Game Template</generator>
+			<originated>2026-12-08</originated>
+		</colophon>
+	</story>
+</ifindex>
